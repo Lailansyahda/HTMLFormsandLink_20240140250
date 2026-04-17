@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Varela+Round&display=swap');
+
+body {
+    background-color: #fdf5e6;
+    background-image: radial-gradient(#d2b48c 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+    font-family: 'Quicksand', sans-serif;
+    color: #5d4037;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+section {
+    border: 4px double #800000;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 30px 10px 30px 10px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 10px 10px 0px #A0522D;
+    text-align: center;
+}
+
+h2, h3 {
+    font-family: 'Varela Round', sans-serif;
+    color: #800000;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.btn-nav {
+    background-color: #800000;
+    border: 2px solid #5d4037;
+    border-radius: 50px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-nav a {
+    color: #fffaf0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-nav:hover {
+    background-color: #A0522D;
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    border: 2px dashed #A0522D;
+    border-radius: 15px;
+    padding: 20px;
+    background: #fffaf0;
+    text-align: left;
+}
+
+legend {
+    background: #800000;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input[type="text"], select, textarea {
+    width: 95%;
+    border: 1px solid #d2b48c;
+    border-radius: 8px;
+    padding: 8px;
+    margin-top: 5px;
+    background: white;
+}
+
+input[type="submit"] {
+    background: #800000;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #A0522D;
+}
